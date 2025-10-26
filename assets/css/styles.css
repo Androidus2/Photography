@@ -1,0 +1,31 @@
+/* tiny custom styles (lightweight) */
+:root {
+    --maxw: 1100px
+}
+
+html,
+body {
+    height: 100%
+}
+
+img {
+    display: block
+}
+
+.nav-link {
+    color: inherit;
+    text-decoration: none
+}
+
+.footer-note {
+    color: #6b7280;
+    font-size: 0.95rem
+}
+
+/* Lightbox transition */
+#lightbox {
+    transition: opacity .18s ease
+}
+
+#lb-img { width: auto; height: 80vh; object-fit: contain; }
+

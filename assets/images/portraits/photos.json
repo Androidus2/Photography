@@ -1,0 +1,44 @@
+[
+  {
+    "file": "abstract.jpg",
+    "thumb": "assets/images/portraits/thumbs/abstract.webp",
+    "full": "assets/images/portraits/full/abstract_full.webp",
+    "caption": "Abstract image"
+  },
+  {
+    "file": "colorful.png",
+    "thumb": "assets/images/portraits/thumbs/colorful.webp",
+    "full": "assets/images/portraits/full/colorful_full.webp",
+    "caption": "Colorful image"
+  },
+  {
+    "file": "Folder.png",
+    "thumb": "assets/images/portraits/thumbs/Folder.webp",
+    "full": "assets/images/portraits/full/Folder_full.webp",
+    "caption": "Folder"
+  },
+  {
+    "file": "gradient.jpg",
+    "thumb": "assets/images/portraits/thumbs/gradient.webp",
+    "full": "assets/images/portraits/full/gradient_full.webp",
+    "caption": "Nice gradient"
+  },
+  {
+    "file": "Logo.png",
+    "thumb": "assets/images/portraits/thumbs/Logo.webp",
+    "full": "assets/images/portraits/full/Logo_full.webp",
+    "caption": "A logo"
+  },
+  {
+    "file": "Sans.png",
+    "thumb": "assets/images/portraits/thumbs/Sans.webp",
+    "full": "assets/images/portraits/full/Sans_full.webp",
+    "caption": "A sans"
+  },
+  {
+    "file": "test.png",
+    "thumb": "assets/images/portraits/thumbs/test.webp",
+    "full": "assets/images/portraits/full/test_full.webp",
+    "caption": "A test"
+  }
+]
